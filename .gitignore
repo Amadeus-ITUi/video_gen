@@ -1,5 +1,6 @@
 # 录制的视频输出
-video/
+video/*
+!video/.gitkeep
 
 # Python 缓存
 __pycache__/
