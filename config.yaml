@@ -1,0 +1,31 @@
+app:
+  title: LoongCar Video Collector
+  output_root: video
+  classes:
+  - medicine
+  - bomb
+  - telescope
+  - armored_car
+  - ambulance
+  - gun
+camera:
+  default_index: 1
+  scan_max_index: 5
+  backend: DSHOW
+  fourcc: YUYV
+  width: 640
+  height: 480
+  fps: 30
+recording:
+  preferred_codecs:
+  - mp4v
+  - avc1
+  - XVID
+  - MJPG
+  extension: .mp4
+  preview_interval_ms: 30
+ui:
+  theme_name: industrial
+  accent_color: '#ff8f3d'
+  preview_min_width: 960
+  preview_min_height: 540

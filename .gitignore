@@ -1,0 +1,22 @@
+# 录制的视频输出
+video/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code 设置
+.vscode/
+
+# 虚拟环境
+venv/
+env/
+.venv/
+.env/
+
+# 系统/缓存文件
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
